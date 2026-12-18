@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64" role="img" aria-labelledby="title desc">
+  <title id="title">Elvora</title>
+  <desc id="desc">Elvora wordmark with a blue and teal abstract E symbol.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#149DFF"/>
+      <stop offset="1" stop-color="#073A9B"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14D9C3"/>
+      <stop offset="1" stop-color="#087EAA"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(5 14)">
+    <path d="M2 22V10C2 4.5 6.5 0 12 0H36C33.5 8 27.5 12 19 12H15C9.5 12 5 15.5 2 22Z" fill="url(#blue)"/>
+    <path d="M2 22C8 14 14 12 21 12H30C27 19 21 23 13 25L2 29Z" fill="url(#teal)"/>
+    <path d="M2 22C6 27 11 29 18 29H36C33 20 27 17 20 17H13C8 17 4 19 2 22Z" fill="url(#blue)"/>
+  </g>
+  <text x="54" y="40" fill="#0B1D38" font-family="Inter, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" letter-spacing="-1.1">Elvora</text>
+</svg>
